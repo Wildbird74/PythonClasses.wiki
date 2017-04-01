@@ -1,0 +1,39 @@
+print()
+
+Exponentiation 4**2 = 16
+Modulo 18%7 = 4
+
+type() - возвращает тип переменной
+
+Data types:
+1. float
+2. int
+3. str
+4. bool
+5. list
+...
+
+str() - convert a value to a string (same for other data types)
+
+"zero-based indexing"
+fam = ['liz', 1.73, 'emma', 1.68, 'mom', 1.71, 'dad', 1.89]
+index:   0     1       2      3     4      5     6      7
+e.g. fam[6] --> 'dad'
+e.g. fam[-2] --> 'dad'
+
+List slicing:
+fam[3:5] --> [1.68, 'mom']
+  [start : end]
+inclusive  exclusive
+
+fam[:4] - starting from 0
+fam[5:] - till end including last one
+fam[:] - all
+
+x = [["a", "b", "c"],["d", "e", "f"],["g", "h", "i"]]
+x[2][0] --> 'g'
+
+List Manipulation
+***
+del(fam[2]) - delete element
+чтобы сделать отдельный лист y=list(x) или y=x[:] (slicing)
