@@ -37,3 +37,32 @@ List Manipulation
 ***
 del(fam[2]) - delete element
 чтобы сделать отдельный лист y=list(x) или y=x[:] (slicing)
+
+max(fam) - find maximum in list
+round(1.68,1)=1.7
+round(1.68)=2
+
+help(round) - have a help
+len(...) - lenght
+
+Methods:
+str - capitalize(), replace(), upper()
+float - bit_length(), conjugate()
+list - index(), count(), append(), reverse()
+
+Packages:
+import numpy as np (replace name to shorter one for future convenience)
+
+Numpy:
+numpy.array(...) - convert list to array
+array can contain only 1 type of the data
+name.shape - return number of rows and elements in (name) array
+name[0] - return 0 line from (name)
+name[0][2] and name[0,2] - same. return 2 element from 0 line
+numpy.mean(name[:,0])
+.median
+corrcoef
+std - standard distribution
+
+height = numpy.round(numpy.random.normal(1.75, 0.20, 5000), 2) - (distribution mean, std dev, number of samples)
+name=numpy.column_stack((height, weight))
